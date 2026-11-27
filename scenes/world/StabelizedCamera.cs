@@ -29,7 +29,7 @@ public partial class StabelizedCamera : Camera3D
 
 		float weight = 1.0f - Mathf.Exp(-(float)delta / Math.Max(SmoothDelay, 0.001f));
 		previousTransform.Origin = previousTransform.Origin.Lerp(adjusted.Origin, weight);
-		previousTransform.Basis = previousTransform.Basis.Slerp(adjusted.Basis.Orthonormalized(), weight);
+		previousTransform.Basis = previousTransform.Basis.Slerp(adjusted.Basis.Orthonormalized(), weight).Orthonormalized();
 
 		var origin = (Node3D)XRCamera.GetParent();
 		GlobalTransform = origin.GlobalTransform * previousTransform;

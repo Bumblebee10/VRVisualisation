@@ -46,12 +46,12 @@ public partial class Player : CharacterBody3D
 			0,
 			-_inputDir.Y
 		);
-		GD.Print(input3DSpace);
+		//GD.Print(input3DSpace);
 
 		float targetSpeed = Input.IsActionPressed("run")
 			? RunSpeed
 			: WalkSpeed;
-		GD.Print(targetSpeed);
+		//GD.Print(targetSpeed);
 
 		Vector3 desiredVelocity = Transform.Basis * input3DSpace * targetSpeed;
 
