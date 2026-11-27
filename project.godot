@@ -15,6 +15,11 @@ run/main_scene="uid://c26kqvqnehwui"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+XRToolsUserSettings="*uid://bqgb8i74tm0t"
+XRToolsRumbleManager="*uid://by853dk86g1qw"
+
 [debug]
 
 gdscript/warnings/unused_signal=0
@@ -23,6 +28,10 @@ gdscript/warnings/untyped_declaration=1
 [dotnet]
 
 project/assembly_name="Goblins Den Course"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot-xr-tools/plugin.cfg")
 
 [filesystem]
 

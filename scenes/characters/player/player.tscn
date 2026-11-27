@@ -3,13 +3,14 @@
 [ext_resource type="Script" uid="uid://ccaj4qoidc8s8" path="res://scenes/characters/player/PlayerNew.cs" id="1_hss88"]
 [ext_resource type="Script" uid="uid://srgbt3f6l7h4" path="res://scenes/characters/player/XRCharacterController.cs" id="2_t61fv"]
 [ext_resource type="PackedScene" uid="uid://cagex3skqy064" path="res://assets/meshes/Sunglasses.glb" id="3_686vu"]
-[ext_resource type="PackedScene" uid="uid://ca1hsj2wnbjn2" path="res://assets/meshes/Hand.glb" id="4_hss88"]
 [ext_resource type="PackedScene" uid="uid://bhy4jvw7djtyd" path="res://scenes/characters/player/vignette.tscn" id="4_qd3e3"]
 [ext_resource type="PackedScene" uid="uid://ceyurav5xb3gi" path="res://fade.tscn" id="5_6avc5"]
+[ext_resource type="PackedScene" uid="uid://b4kad2kuba1yn" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/left_hand_low.tscn" id="6_mk55u"]
+[ext_resource type="PackedScene" uid="uid://l2n30mpbkdyw" path="res://addons/godot-xr-tools/hands/scenes/lowpoly/right_hand_low.tscn" id="7_xuses"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6avc5"]
 radius = 0.25
-height = 0.75
+height = 0.5
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_grdoj"]
 resource_local_to_scene = true
@@ -54,7 +55,7 @@ mesh = SubResource("SphereMesh_grdoj")
 [node name="Sunglasses" parent="XROrigin3D/Camera3D/MeshInstance3D" unique_id=263299253 instance=ExtResource("3_686vu")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -0.48550203)
 
-[node name="Cube" parent="XROrigin3D/Camera3D/MeshInstance3D/Sunglasses" index="1" unique_id=571787969]
+[node name="Cube" parent="XROrigin3D/Camera3D/MeshInstance3D/Sunglasses" index="1" unique_id=605051695]
 layers = 2
 
 [node name="LabelHead" type="Label3D" parent="XROrigin3D/Camera3D" unique_id=1699919177]
@@ -73,15 +74,13 @@ transform = Transform3D(1, 0, 0, 0, 0.9999998, 0, 0, 0, 0.9999999, 0, -1.4999999
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62172306, 0.58881605, -1.1157461)
 tracker = &"left_hand"
 
-[node name="LeftHand" parent="XROrigin3D/LeftHand" unique_id=1280766706 instance=ExtResource("4_hss88")]
-transform = Transform3D(0.25, 0, -3.8503927e-08, 0, 0.255, 0, -3.774895e-08, 0, -0.255, 0, 0, 0)
+[node name="LeftHand" parent="XROrigin3D/LeftHand" unique_id=79660719 instance=ExtResource("6_mk55u")]
 
 [node name="RightHand" type="XRController3D" parent="XROrigin3D" unique_id=1585480981]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.77258897, 0.51972616, -1.0416814)
 tracker = &"right_hand"
 
-[node name="RightHand" parent="XROrigin3D/RightHand" unique_id=1568876118 instance=ExtResource("4_hss88")]
-transform = Transform3D(-0.255, 0, -3.8503927e-08, 0, 0.255, 0, 3.8503927e-08, 0, -0.255, 0, 0, 0)
+[node name="RightHand" parent="XROrigin3D/RightHand" unique_id=1913234554 instance=ExtResource("7_xuses")]
 
 [node name="LabelOrigin" type="Label3D" parent="XROrigin3D" unique_id=486688257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05734696, 0)
