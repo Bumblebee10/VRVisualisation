@@ -7,12 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://bhy4jvw7djtyd" path="res://scenes/characters/player/vignette.tscn" id="4_qd3e3"]
 [ext_resource type="PackedScene" uid="uid://ceyurav5xb3gi" path="res://fade.tscn" id="5_6avc5"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6avc5"]
-radius = 0.25
-height = 0.75
-
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_grdoj"]
 resource_local_to_scene = true
+radius = 0.25
+height = 0.7
 
 [sub_resource type="SphereMesh" id="SphereMesh_grdoj"]
 
@@ -24,8 +22,9 @@ turn_controller = NodePath("XROrigin3D/RightHand")
 vignette = NodePath("XROrigin3D/Camera3D/Vignette")
 HeadCamera = NodePath("XROrigin3D/Camera3D")
 HeadOffset = 0.05
+UpperBodyHeight = 0.7
 bodyCollision = NodePath("BodyCollision")
-bodyShape = SubResource("CapsuleShape3D_6avc5")
+bodyShape = SubResource("CapsuleShape3D_grdoj")
 floorRayCast = NodePath("FloorRayCast")
 
 [node name="BodyCollision" type="CollisionShape3D" parent="." unique_id=2043269275]
@@ -54,7 +53,7 @@ mesh = SubResource("SphereMesh_grdoj")
 [node name="Sunglasses" parent="XROrigin3D/Camera3D/MeshInstance3D" unique_id=263299253 instance=ExtResource("3_686vu")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -0.48550203)
 
-[node name="Cube" parent="XROrigin3D/Camera3D/MeshInstance3D/Sunglasses" index="1" unique_id=571787969]
+[node name="Cube" parent="XROrigin3D/Camera3D/MeshInstance3D/Sunglasses" index="1" unique_id=264944352]
 layers = 2
 
 [node name="LabelHead" type="Label3D" parent="XROrigin3D/Camera3D" unique_id=1699919177]
