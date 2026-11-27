@@ -19,7 +19,7 @@ public partial class StabelizedCamera : Camera3D
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
-		GD.Print(XRCamera.Transform);
+		//GD.Print(XRCamera.Transform);
 		Transform3D adjusted = XRCamera.Transform;
 		Vector3 forward = -adjusted.Basis.Z.Normalized();
 		if (Math.Abs(forward.Dot(Vector3.Up)) < 0.999f)

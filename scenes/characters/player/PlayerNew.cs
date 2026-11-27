@@ -25,7 +25,7 @@ public partial class PlayerNew : CharacterBody3D
 
 	[ExportGroup("Upper Body")]
 	[Export] public float UpperBodyHeight = 0.4f;
-	[Export] public float UpperBodyRadius = 0.25f;
+	[Export] public float UpperBodyRadius = 0.05f;
 
 	[ExportGroup("PID Controller")]
 	[Export] public float ProportionalGain = 45.0f;
@@ -54,10 +54,12 @@ public partial class PlayerNew : CharacterBody3D
 
 		float radius = Mathf.Max(0.01f, UpperBodyRadius);
 		float height = Mathf.Max(UpperBodyHeight, radius * 2f);
+		
 
-		if (!Mathf.IsEqualApprox(bodyShape.Radius, radius))
+		if (bodyShape.Radius != radius)
 		{
 			bodyShape.Radius = radius;
+			GD.Print("Updated body shape radius to: " + radius);
 		}
 
 		if (!Mathf.IsEqualApprox(bodyShape.Height, height)) 
