@@ -62,7 +62,6 @@ billboard = 1
 text = "Head"
 
 [node name="Vignette" parent="XROrigin3D/Camera3D" unique_id=507731644 instance=ExtResource("4_qd3e3")]
-visible = false
 Radius = 0.6
 
 [node name="Fade" parent="XROrigin3D/Camera3D" unique_id=150254729 instance=ExtResource("5_6avc5")]
